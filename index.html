@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio · Desarrollo FullStack</title>
+  <meta name="description" content="Portfolio de proyectos de desarrollo FullStack">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="menu">
+    <a class="marca" href="#inicio" data-texto="nombre">Mi portfolio</a>
+    <nav>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#conocimientos">Conocimientos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="inicio">
+      <div class="contenedor inicio-rejilla">
+        <div>
+          <h1 data-texto="titulo">Desarrollador/a FullStack</h1>
+          <p class="intro" data-texto="intro"></p>
+          <div class="botones">
+            <a class="boton amarillo" href="#proyectos">Ver proyectos</a>
+            <a class="boton borde" id="cv" target="_blank" rel="noopener" hidden>Ver CV</a>
+          </div>
+        </div>
+        <div class="foto" id="foto"></div>
+      </div>
+    </section>
+
+    <section id="proyectos" class="proyectos">
+      <div class="contenedor">
+        <h2>Proyectos</h2>
+        <div class="filtros" id="filtros"></div>
+        <div class="rejilla" id="galeria"></div>
+      </div>
+    </section>
+
+    <section id="conocimientos" class="conocimientos">
+      <div class="contenedor">
+        <h2>Conocimientos</h2>
+        <div class="rejilla" id="habilidades"></div>
+      </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+      <div class="contenedor">
+        <h2>Hablemos</h2>
+        <p>Estoy disponible para nuevas oportunidades.</p>
+        <div class="botones" id="enlaces"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
