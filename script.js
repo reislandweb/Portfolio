@@ -31,7 +31,7 @@ const proyectos = [
     categoria: "Frontend",
     tecnologias: ["HTML", "CSS", "JavaScript", "Leaflet", "Chartist", "API REST"],
     imagen: "",
-    demo: "", // pega aquí la URL cuando lo subas
+    demo: "https://webterremotos.vercel.app/",
     codigo: "https://github.com/reislandweb/web_terremotos",
   },
   {
